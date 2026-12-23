@@ -1,0 +1,93 @@
+[
+  {
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+      "name": "Яблоко Голден",
+      "slug": "apple-golden",
+      "subcategory": 1,
+      "price": "89.90",
+      "image_small": "products/small/apple-golden.jpg",
+      "image_medium": "products/medium/apple-golden.jpg",
+      "image_large": "products/large/apple-golden.jpg"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 2,
+    "fields": {
+      "name": "Банан",
+      "slug": "banana",
+      "subcategory": 2,
+      "price": "59.50",
+      "image_small": "products/small/banana.jpg",
+      "image_medium": "products/medium/banana.jpg",
+      "image_large": "products/large/banana.jpg"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 3,
+    "fields": {
+      "name": "Апельсин",
+      "slug": "orange",
+      "subcategory": 3,
+      "price": "79.00",
+      "image_small": "products/small/orange.jpg",
+      "image_medium": "products/medium/orange.jpg",
+      "image_large": "products/large/orange.jpg"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 4,
+    "fields": {
+      "name": "Помидор",
+      "slug": "tomato",
+      "subcategory": 4,
+      "price": "149.00",
+      "image_small": "products/small/tomato.jpg",
+      "image_medium": "products/medium/tomato.jpg",
+      "image_large": "products/large/tomato.jpg"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 5,
+    "fields": {
+      "name": "Огурец",
+      "slug": "cucumber",
+      "subcategory": 5,
+      "price": "99.00",
+      "image_small": "products/small/cucumber.jpg",
+      "image_medium": "products/medium/cucumber.jpg",
+      "image_large": "products/large/cucumber.jpg"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 6,
+    "fields": {
+      "name": "Молоко 3.2%",
+      "slug": "milk-3-2",
+      "subcategory": 6,
+      "price": "85.00",
+      "image_small": "products/small/milk-3-2.jpg",
+      "image_medium": "products/medium/milk-3-2.jpg",
+      "image_large": "products/large/milk-3-2.jpg"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 7,
+    "fields": {
+      "name": "Сыр Гауда",
+      "slug": "cheese-gouda",
+      "subcategory": 7,
+      "price": "599.00",
+      "image_small": "products/small/cheese-gouda.jpg",
+      "image_medium": "products/medium/cheese-gouda.jpg",
+      "image_large": "products/large/cheese-gouda.jpg"
+    }
+  }
+]

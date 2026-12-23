@@ -1,0 +1,99 @@
+[
+  {
+    "model": "categories.category",
+    "pk": 1,
+    "fields": {
+      "name": "Фрукты",
+      "slug": "fruits",
+      "image": "categories/fruits.jpg"
+    }
+  },
+  {
+    "model": "categories.category",
+    "pk": 2,
+    "fields": {
+      "name": "Овощи",
+      "slug": "vegetables",
+      "image": "categories/vegetables.jpg"
+    }
+  },
+  {
+    "model": "categories.category",
+    "pk": 3,
+    "fields": {
+      "name": "Молочные продукты",
+      "slug": "dairy",
+      "image": "categories/dairy.jpg"
+    }
+  },
+  {
+    "model": "categories.subcategory",
+    "pk": 1,
+    "fields": {
+      "name": "Яблоки",
+      "slug": "apples",
+      "image": "subcategories/apples.jpg",
+      "category": 1
+    }
+  },
+  {
+    "model": "categories.subcategory",
+    "pk": 2,
+    "fields": {
+      "name": "Бананы",
+      "slug": "bananas",
+      "image": "subcategories/bananas.jpg",
+      "category": 1
+    }
+  },
+  {
+    "model": "categories.subcategory",
+    "pk": 3,
+    "fields": {
+      "name": "Цитрусовые",
+      "slug": "citrus",
+      "image": "subcategories/citrus.jpg",
+      "category": 1
+    }
+  },
+  {
+    "model": "categories.subcategory",
+    "pk": 4,
+    "fields": {
+      "name": "Помидоры",
+      "slug": "tomatoes",
+      "image": "subcategories/tomatoes.jpg",
+      "category": 2
+    }
+  },
+  {
+    "model": "categories.subcategory",
+    "pk": 5,
+    "fields": {
+      "name": "Огурцы",
+      "slug": "cucumbers",
+      "image": "subcategories/cucumbers.jpg",
+      "category": 2
+    }
+  },
+  {
+    "model": "categories.subcategory",
+    "pk": 6,
+    "fields": {
+      "name": "Молоко",
+      "slug": "milk",
+      "image": "subcategories/milk.jpg",
+      "category": 3
+    }
+  },
+  {
+    "model": "categories.subcategory",
+    "pk": 7,
+    "fields": {
+      "name": "Сыр",
+      "slug": "cheese",
+      "image": "subcategories/cheese.jpg",
+      "category": 3
+    }
+  }
+]
